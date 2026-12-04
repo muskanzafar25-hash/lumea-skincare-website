@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+
+<html lang="en"> <head>     <meta charset="UTF-8">     <meta name="viewport" content="width=device-width, initial-scale=1.0">     <title>Shop | LUMÉA\</title>     <link rel="stylesheet" href="CSS/style.css">\</head>
+
+<body>
+
+
+<header>
+    <nav>
+        <div class="logo">LUMÉA</div>
+
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="products.html">Shop</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="cart.html">Cart</a></li>
+        </ul>
+    </nav>
+</header>
+
+<main class="shop-intro">
+    <p class="small-heading">OUR COLLECTION</p>
+
+    <h1>Skincare made simple.</h1>
+
+    <p>
+        Thoughtfully made essentials for your everyday skincare routine.
+    </p>
+    <section class="shop-products">
+
+    <div class="product-card">
+        <div class="product-image">
+            <img src="images/cleanser.png" alt="Gentle Glow Cleanser">
+        </div>
+        <h3>Gentle Glow Cleanser</h3>
+        <p>Soft cleansing for fresh, comfortable skin.</p>
+        <span>$18</span>
+       <a href="#" class="product-button"
+   data-product="Gentle Glow Cleanser"
+   data-price="18"
+   data-description="Soft cleansing for fresh, comfortable skin.">
+   VIEW PRODUCT
+</a>
+        <button class="add-to-cart" data-product="Gentle Glow Cleanser" data-price="18">
+    ADD TO CART
+</button>
+    </div>
+
+    <div class="product-card">
+        <div class="product-image">
+            <img src="images/serum.png" alt="Hydra Balance Serum">
+        </div>
+        <h3>Hydra Balance Serum</h3>
+        <p>Lightweight hydration for a healthy glow.</p>
+        <span>$24</span>
+        <a href="#" class="product-button"
+   data-product="Hydra Balance Serum"
+   data-price="24"
+   data-description="Lightweight hydration for a healthy glow.">
+   VIEW PRODUCT
+</a>
+        <button class="add-to-cart" data-product="Hydra Balance Serum" data-price="24">
+    ADD TO CART
+</button>
+    </div>
+
+    <div class="product-card">
+        <div class="product-image">
+            <img src="images/cream.png" alt="Barrier Repair Cream">
+        </div>
+        <h3>Barrier Repair Cream</h3>
+        <p>Comforting moisture for your skin barrier.</p>
+        <span>$22</span>
+        <a href="#" class="product-button"
+   data-product="Barrier Repair Cream"
+   data-price="22"
+   data-description="Comforting moisture for your skin barrier.">
+   VIEW PRODUCT
+</a>
+        <button class="add-to-cart" data-product="Barrier Repair Cream" data-price="22">
+    ADD TO CART
+</button>
+    </div>
+
+</section>
+</main>
+<div class="product-modal" id="product-modal">
+
+    <div class="product-modal-content">
+
+        <button class="close-modal" id="close-modal">×</button>
+
+        <p class="small-heading">LUMÉA ESSENTIAL</p>
+
+        <h2 id="modal-product-name">Product Name</h2>
+
+        <p id="modal-product-price">$0</p>
+
+        <p id="modal-product-description">
+            Thoughtfully made for your everyday skincare routine.
+        </p>
+
+        <button class="modal-add-to-cart" id="modal-add-to-cart">
+            ADD TO CART
+        </button>
+
+    </div>
+
+</div>
+<footer>
+    <div class="footer-content">
+
+        <div class="footer-brand">
+            <h2>LUMÉA</h2>
+            <p>Simple care for naturally healthy skin.</p>
+        </div>
+
+        <div class="footer-links">
+            <a href="#">Home</a>
+            <a href="#">Shop</a>
+            <a href="#">About</a>
+            <a href="#">Contact</a>
+        </div>
+
+    </div>
+
+    <div class="footer-bottom">
+        <p>© 2026 LUMÉA. All rights reserved.</p>
+    </div>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>
