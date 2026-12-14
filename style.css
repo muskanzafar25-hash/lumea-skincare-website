@@ -992,3 +992,39 @@ nav ul li a:hover {
     font-size: 15px;
     line-height: 1.6;
 }
+
+/* ===== PHONE LAYOUT (keep this at the very end of the file) ===== */
+@media (max-width: 768px) {
+    header { padding: 18px 16px; }
+    nav { flex-direction: column; gap: 14px; }
+    nav ul { flex-wrap: wrap; justify-content: center; gap: 8px 20px; }
+
+    .hero { flex-direction: column; min-height: 0; gap: 30px; padding: 45px 20px; text-align: center; }
+    .hero-content, .hero-image { flex: none; width: 100%; height: auto; }
+    .hero h1 { font-size: 36px; }
+    .hero-text { margin-left: auto; margin-right: auto; }
+
+    .products, .shop-products, .about-values { flex-direction: column; align-items: center; }
+    .shop-intro { padding: 45px 16px 0; }
+    .shop-products { padding: 35px 0 50px; }
+    .product-card, .shop-products .product-card { width: 100%; max-width: 420px; }
+    .product-image, .shop-products .product-image { height: auto; aspect-ratio: 3 / 2; }
+
+    .about-page { padding: 45px 16px 60px; }
+    .about-values { margin-top: 30px; padding: 20px 0; }
+    .about-values div { flex: none; width: 100%; max-width: 420px; }
+
+    .shop-intro h1, .contact-page h1, .about-page h1, .cart-page h1 { font-size: 32px; }
+    .cta h2 { font-size: 30px; }
+
+    .cart-page { padding: 45px 16px 60px; }
+    #cart-items > div { flex-wrap: wrap; justify-content: center; gap: 14px; padding: 20px 16px; }
+    #cart-items > div .cart-product-name { flex: 0 0 100%; text-align: center; }
+    #cart-items > div .cart-product-price { flex: 0 0 100%; }
+    .remove-item { margin-left: 0; }
+
+    .product-modal-content { width: calc(100% - 32px); max-height: 90vh; overflow-y: auto; padding: 45px 22px 28px; }
+
+    .footer-content { flex-direction: column; gap: 25px; text-align: center; }
+    .footer-links { flex-wrap: wrap; justify-content: center; gap: 12px 24px; }
+}
